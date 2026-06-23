@@ -1,9 +1,8 @@
 import os
+import pygame as pg
 import random
 import sys
 import time
-import pygame as pg
-
 
 WIDTH = 1100  # ゲームウィンドウの幅
 HEIGHT = 650  # ゲームウィンドウの高さ
